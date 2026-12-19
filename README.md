@@ -1,2 +1,11 @@
-# KYNEX-Releases
-Установщики KYNEX для Android ARM64 и Windows x64 · Orbit 3B · Built with Qwen
+# KYNEX
+
+Локальный чат для Android ARM64 и Windows x64. Выбери установщик для своего устройства.
+
+[Скачать для Android](https://github.com/Bibaltrus/KYNEX-Releases/releases/latest/download/KYNEX-Android-arm64.apk) · [Скачать для Windows](https://github.com/Bibaltrus/KYNEX-Releases/releases/latest/download/KYNEX-Windows-Setup.exe)
+
+**Обновление**. Установи файл поверх текущей версии, сохранив прежнюю папку на ПК. Если система сообщает о несовместимой подписи, оставь установленное приложение на месте и сохрани важные данные. Удаление приложения на телефоне может стереть чаты.
+
+Начиная с 0.9.2 KYNEX проверяет новые версии через GitHub и может загрузить установщик в безлимитной сети. Перед установкой проверь версию и подтверди обновление. Настройки доступны в разделе «Обновления». Проверка не передаёт тексты чатов.
+
+**Orbit 3B · Built with Qwen**. Модель и диктовка входят в комплект. Условия [Qwen Research License](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct-GGUF/blob/main/LICENSE) и уведомления об авторских правах включены в установочные файлы. Для некоммерческого использования в соответствии с лицензией.
